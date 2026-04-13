@@ -1,0 +1,18 @@
+# Metabase binary ja data (ei versionhallintaan)
+metabase.jar
+*.db.mv.db
+*.db.trace.db
+metabase.db*
+
+# Plugins (ladataan deploy-skriptillä)
+plugins/
+
+# Ympäristömuuttujat
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# Docker
+.flowboard/
